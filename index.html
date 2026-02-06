@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <title>简易记账</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="应用容器">
+        <!-- 头部统计区域 -->
+        <header class="头部">
+            <h1 class="标题">📝 简易记账</h1>
+            <div class="统计切换按钮">
+                <button class="切换按钮" data-period="day">今日</button>
+                <button class="切换按钮" data-period="week">本周</button>
+                <button class="切换按钮" data-period="month">本月</button>
+                <button class="切换按钮" data-period="year">今年</button>
+                <button class="切换按钮 active" data-period="custom">📅 指定日期</button>
+            </div>
+            <div class="日历选择区域" id="日历选择区域">
+                <label class="日历标签">选择日期：</label>
+                <input type="date" id="查看日期选择" class="日历输入">
+            </div>
+            <div class="金额统计">
+                <span class="统计标签" id="统计标签">今日支出：</span>
+                <span class="统计金额" id="总金额">¥0.00</span>
+            </div>
+        </header>
+
+        <!-- 添加记账表单 -->
+        <section class="添加区域">
+            <div class="表单容器">
+                <input type="text" id="项目输入" class="输入框" placeholder="输入项目名称">
+                <input type="number" id="金额输入" class="输入框" placeholder="输入金额">
+                <input type="date" id="日期输入" class="输入框">
+                <button id="添加按钮" class="添加按钮">➕ 添加记录</button>
+            </div>
+        </section>
+
+        <!-- 记账列表 -->
+        <section class="列表区域">
+            <h2 class="列表标题">记账记录</h2>
+            <div id="记录列表" class="记录列表">
+                <!-- 记录项将动态添加到这里 -->
+            </div>
+            <div id="空状态" class="空状态">
+                <p>暂无记录</p>
+                <p>开始添加你的第一笔消费吧～</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

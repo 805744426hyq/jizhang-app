@@ -1,0 +1,300 @@
+/* 通用样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 10px;
+    color: #333;
+}
+
+.应用容器 {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 头部样式 */
+.头部 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.标题 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #667eea;
+}
+
+.统计切换按钮 {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.切换按钮 {
+    flex: 1;
+    padding: 10px 5px;
+    border: 2px solid #667eea;
+    background: white;
+    color: #667eea;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.切换按钮.active {
+    background: #667eea;
+    color: white;
+}
+
+/* 日历选择区域样式 */
+.日历选择区域 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 12px;
+    background: #f8f9ff;
+    border-radius: 10px;
+}
+
+.日历标签 {
+    font-size: 14px;
+    color: #667eea;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.日历输入 {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #667eea;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.日历输入::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(0.3) sepia(1) saturate(5) hue-rotate(220deg);
+}
+
+.金额统计 {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+}
+
+.统计标签 {
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.统计金额 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 添加区域样式 */
+.添加区域 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.表单容器 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.输入框 {
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.输入框:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.添加按钮 {
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.添加按钮:active {
+    transform: scale(0.98);
+}
+
+/* 列表区域样式 */
+.列表区域 {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.列表标题 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #667eea;
+}
+
+.记录列表 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.记录项 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #f8f9ff;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.记录信息 {
+    flex: 1;
+}
+
+.记录项目 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.记录日期 {
+    font-size: 12px;
+    color: #888;
+}
+
+.记录金额 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #764ba2;
+    margin-right: 15px;
+}
+
+/* 操作按钮组样式 */
+.操作按钮组 {
+    display: flex;
+    gap: 8px;
+}
+
+.编辑按钮 {
+    padding: 8px 12px;
+    background: #2ed573;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.编辑按钮:hover {
+    background: #26af61;
+}
+
+.删除按钮 {
+    padding: 8px 12px;
+    background: #ff4757;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.删除按钮:hover {
+    background: #e03b4a;
+}
+
+/* 取消按钮样式 */
+.取消按钮 {
+    padding: 15px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.取消按钮:active {
+    transform: scale(0.98);
+}
+
+/* 编辑中的按钮样式 */
+.添加按钮.编辑中 {
+    background: linear-gradient(135deg, #2ed573 0%, #26af61 100%);
+}
+
+/* 空状态样式 */
+.空状态 {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+}
+
+.空状态 p {
+    margin: 5px 0;
+}
+
+/* 分组标题 */
+.分组标题 {
+    font-size: 14px;
+    color: #888;
+    padding: 10px 5px;
+    margin-top: 10px;
+}
+
+/* 日期为今天的记录 */
+.记录项.今天 {
+    border-left-color: #2ed573;
+}
+
+/* 滚动条样式 */
+.记录列表 {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.记录列表::-webkit-scrollbar {
+    width: 4px;
+}
+
+.记录列表::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 2px;
+}
